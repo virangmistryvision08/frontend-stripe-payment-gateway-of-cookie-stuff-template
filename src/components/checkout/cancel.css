@@ -1,0 +1,95 @@
+:root {
+    --bg: #0f172a;
+    --card: #1e293b;
+    --muted: #94a3b8;
+    --accent: #ef4444;
+    /* red */
+    --radius: 14px;
+}
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0
+}
+
+.wrapper {
+    font-family: Inter, system-ui, sans-serif;
+    /* background: linear-gradient(180deg, #0f172a, #1e293b); */
+    color: #f1f5f9;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 100vh;
+    padding: 20px;
+}
+
+
+.card {
+    width: 100%;
+    max-width: 600px;
+    /* background: var(--card); */
+    border-radius: var(--radius);
+    padding: 40px 28px;
+    text-align: center;
+    box-shadow: 0 8px 30px rgba(0, 0, 0, 0.4);
+    animation: fadeIn .5s ease;
+}
+
+
+.icon {
+    width: 100px;
+    height: 100px;
+    border-radius: 50%;
+    background: rgba(239, 68, 68, 0.1);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 0 auto 20px;
+    flex-shrink: 0;
+}
+
+.icon svg {
+    width: 50px;
+    height: 50px;
+    fill: var(--accent);
+}
+
+
+.title {
+    font-size: 28px;
+    margin-bottom: 12px;
+}
+
+.cancelText {
+    color: var(--muted);
+    font-size: 16px;
+    margin-bottom: 24px;
+    line-height: 1.5;
+}
+
+
+.actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 14px;
+    justify-content: center;
+}
+
+.btn {
+    padding: 12px 20px;
+    border: none;
+    border-radius: 8px;
+    font-size: 15px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all .2s ease;
+    text-decoration: none;
+    display: inline-block;
+    min-width: 140px;
+    text-align: center;
+}
+
+.btn-primary {
+    background: var(--accent);
+}

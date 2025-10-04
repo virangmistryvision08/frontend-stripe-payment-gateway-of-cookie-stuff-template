@@ -1,0 +1,37 @@
+.backgroundImgOfCourse{
+    height: 50vh;
+    width: 100%;
+    background-image: url(../../../images/course/singleCourseBackground.png);
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    object-fit: cover;
+    transform: scale(-1,1);
+    margin-top:52px;
+}
+.container{
+    height: 100%;
+    width: 80%;
+    margin: 0 auto;
+    padding: 50px 0px;
+    display: flex;
+    justify-content: end;
+    align-items: center;
+}
+.content{
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    transform: scale(-1, 1);
+}
+.content h1{
+    font-family: "Yeseva One";
+    font-size: 2.4rem;
+}
+.content p{
+    font-family: "Poppins";
+    font-size: 18px;
+}
+.content p span{
+    color: #f99106;
+}
